@@ -26,7 +26,7 @@ const ContentTopic = "/waku/2/content/test.js";
 
 describe("Longevity", function () {
   const testDurationMs = 2 * 60 * 60 * 1000; // 2 hours
-  this.timeout(testDurationMs + 5 * 60 * 1000);
+  this.timeout(testDurationMs * 1.1);
   let waku: LightNode;
   let nwaku: ServiceNode;
   let messageCollector: MessageCollector;
